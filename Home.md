@@ -1,6 +1,6 @@
 ## Vitruvius Editor Overview
 
-The **Vitruvius Editor** is a powerful, integrated development environment that connects directly to a Vitruvius-Server. It is designed to graphically display and interact with views generated from a VSUM, providing an intuitive and visually appealing way to explore your project data.
+The **Vitruvius Editor** is a powerful, integrated development environment that connects directly to a Vitruvius-Server (https://github.com/vitruv-tools/). It is designed to graphically display and interact with views generated from a VSUM, providing an intuitive and visually appealing way to explore your project data.
 
 ### Key Features
 
