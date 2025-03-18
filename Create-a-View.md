@@ -20,6 +20,13 @@ The **internal selector** is responsible for applying a selection to the root ob
 - Use an existing Selector, or  
 - Create a new Selector if none meets your needs.
 
+### Example:
+`class AllSelector : Selector {
+    override fun applySelection(viewSelector: ViewSelector) {
+        viewSelector.selectableElements.forEach{ viewSelector.setSelected(it, true)}
+    }
+}`
+
 ---
 
 ## Step 3: Choose the DisplayContentMapper
