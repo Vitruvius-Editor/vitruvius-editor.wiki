@@ -31,8 +31,6 @@ class AllSelector : Selector {
     }
 }
 
----
-
 ## Step 3: Choose the DisplayContentMapper
 
 Decide on the **DisplayContentMapper** to use for your view. This mapper's role is to determine how your mapped eObjects will be represented in Theia. Keep in mind:
