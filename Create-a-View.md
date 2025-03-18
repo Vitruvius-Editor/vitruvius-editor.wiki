@@ -52,7 +52,7 @@ Develop a new class that extends the **ContentSelector** interface. The purpose 
             if(windows.contains(next.name)){
                 mutablePreMappedWindows.find { it.name == next.name }?.addEObject(next)
             }
-          }
+        }
         return mutablePreMappedWindows.map { it.toPreMappedWindow() }
     }
 ```
