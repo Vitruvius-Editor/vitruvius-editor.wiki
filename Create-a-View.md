@@ -57,6 +57,8 @@ Develop a new class that extends the **ContentSelector** interface. The purpose 
     }
 ```
 
+Note that you can select every EObject you want, not only RootObjects like in the internal selector.
+
 
 ---
 
