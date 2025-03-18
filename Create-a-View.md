@@ -21,6 +21,7 @@ The **internal selector** is responsible for applying a selection to the root ob
 - Create a new Selector if none meets your needs.
 
 ### Example:
+
 ```kotlin
 class AllSelector : Selector {
     override fun applySelection(viewSelector: ViewSelector) {
@@ -29,7 +30,6 @@ class AllSelector : Selector {
         }
     }
 }
-```kotlin
 
 ---
 
