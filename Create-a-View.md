@@ -22,15 +22,14 @@ The **internal selector** is responsible for applying a selection to the root ob
 
 ### Example:
 
-```kotlin
-class AllSelector : Selector {
-    override fun applySelection(viewSelector: ViewSelector) {
-        viewSelector.selectableElements.forEach {
-            viewSelector.setSelected(it, true)
-        }
-    }
-}
-```kotlin
+```class AllSelector : Selector {```
+    ```override fun applySelection(viewSelector: ViewSelector) {```
+        ```viewSelector.selectableElements.forEach {```
+            ```viewSelector.setSelected(it, true)```
+        ```}```
+    ```}```
+```}```
+
 
 ## Step 3: Choose the DisplayContentMapper
 
