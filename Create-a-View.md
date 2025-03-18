@@ -9,7 +9,7 @@ Create a new class that implements the **DisplayView** interface. During this pr
 - **Choose a Unique Name:**  
   Ensure the name does not duplicate an existing view.
 - **Specify the ViewType:**  
-  Assign a ViewType that matches an existing type on your Vitruvius-Server. A ViewType with the same name must already exist.
+  Assign a ViewType that matches an existing type on your Vitruvius-Server. This is done by setting the viewTypeName property to the name of a viewType that exists in the backend.
 
 ---
 
@@ -27,7 +27,7 @@ The **internal selector** is responsible for applying a selection to the root ob
 Decide on the **DisplayContentMapper** to use for your view. This mapper's role is to determine how your mapped eObjects will be represented in Theia. Keep in mind:
 
 - A **DisplayContentMapper** should have a corresponding visualizer on the frontend.
-- The visualizer with the same name must exist to render the contents produced by the mapper.
+- The name of the content mapper must be the same as the visualizer name in the frontend.
 
 ---
 
