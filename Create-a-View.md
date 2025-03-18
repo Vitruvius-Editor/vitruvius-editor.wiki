@@ -29,7 +29,7 @@ class AllSelector : Selector {
             viewSelector.setSelected(it, true)
         }
     }
-}
+}`
 
 ## Step 3: Choose the DisplayContentMapper
 
