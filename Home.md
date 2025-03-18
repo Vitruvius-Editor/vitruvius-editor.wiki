@@ -11,7 +11,7 @@ The **Vitruvius Editor** is a powerful, integrated development environment that 
   Complex VSUM views can be transformed into clear, interactive visualizations, making it easier to understand and navigate your model's structure.
 
 - **Interactive Interface:**  
-  Experience a dynamic and responsive interface that empowers you to load views in real time, perform direct view editing, and seamlessly synchronize your modifications with the server.
+  Experience a dynamic and responsive interface that empowers you to load views in real time, switch view dynamically, perform direct view editing, and seamlessly synchronize your modifications with the server.
 
 ### How It Works
 
