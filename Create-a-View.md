@@ -28,7 +28,7 @@ class AllSelector : Selector {
             viewSelector.setSelected(it, true)
         }
     }
-}
+}```
 
 ---
 
