@@ -1,5 +1,3 @@
-# Create a New View
-
 This page outlines the steps required to create a new view in our system. Follow these instructions carefully to ensure that your new view is properly set up and integrated with the necessary components.
 
 ---
