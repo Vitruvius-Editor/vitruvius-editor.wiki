@@ -21,14 +21,15 @@ The **internal selector** is responsible for applying a selection to the root ob
 - Create a new Selector if none meets your needs.
 
 ### Example:
+```
+class AllSelector : Selector {
+    override fun applySelection(viewSelector: ViewSelector) {
+        viewSelector.selectableElements.forEach{ viewSelector.setSelected(it, true)}
+    }
+}
+```
 
-```class AllSelector : Selector {```
-    ```override fun applySelection(viewSelector: ViewSelector) {```
-        ```viewSelector.selectableElements.forEach {```
-            ```viewSelector.setSelected(it, true)```
-        ```}```
-    ```}```
-```}```
+
 
 
 ## Step 3: Choose the DisplayContentMapper
@@ -43,6 +44,19 @@ Decide on the **DisplayContentMapper** to use for your view. This mapper's role 
 ## Step 4: Create a New Content Selector
 
 Develop a new class that extends the **ContentSelector** interface. The purpose of the Content Selector is to determine which eObjects are necessary for each window to be mapped correctly.
+
+```
+ override fun applySelection(rootObjects: List<EObject>, windows: Set<String>): List<PreMappedWindow<UmlDiagram>> {
+        val mutablePreMappedWindows = ContentSelector.createMutablePreMappedWindows(windows)
+        for (rootObject in rootObjects) {
+            if(windows.contains(next.name)){
+                mutablePreMappedWindows.find { it.name == next.name }?.addEObject(next)
+            }
+          }
+        return mutablePreMappedWindows.map { it.toPreMappedWindow() }
+    }
+```
+
 
 ---
 
