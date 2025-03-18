@@ -21,11 +21,14 @@ The **internal selector** is responsible for applying a selection to the root ob
 - Create a new Selector if none meets your needs.
 
 ### Example:
-`class AllSelector : Selector {
+```kotlin
+class AllSelector : Selector {
     override fun applySelection(viewSelector: ViewSelector) {
-        viewSelector.selectableElements.forEach{ viewSelector.setSelected(it, true)}
+        viewSelector.selectableElements.forEach {
+            viewSelector.setSelected(it, true)
+        }
     }
-}`
+}
 
 ---
 
