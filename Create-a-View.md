@@ -29,7 +29,8 @@ class AllSelector : Selector {
             viewSelector.setSelected(it, true)
         }
     }
-}`
+}
+```kotlin
 
 ## Step 3: Choose the DisplayContentMapper
 
