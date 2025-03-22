@@ -49,8 +49,8 @@ Develop a new class that extends the **ContentSelector** interface. The purpose 
  override fun applySelection(rootObjects: List<EObject>, windows: Set<String>): List<PreMappedWindow<UmlDiagram>> {
         val mutablePreMappedWindows = ContentSelector.createMutablePreMappedWindows(windows)
         for (rootObject in rootObjects) {
-            if(windows.contains(next.name)){ //The window is selected
-                mutablePreMappedWindows.find { it.name == next.name }?.addEObject(next) //I want this EObject for my mapper
+            if(windows.contains(rootObject.name)){ //The window is selected
+                mutablePreMappedWindows.find { it.name == rootObject.name }?.addEObject(rootObject) //I want this EObject for my mapper
             }
         }
         return mutablePreMappedWindows.map { it.toPreMappedWindow() }
