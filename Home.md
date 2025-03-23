@@ -1,45 +1,42 @@
-## Vitruvius Editor Overview
+## Overview of the Vitruvius Editor
 
-The **Vitruvius Editor** is a powerful, integrated development environment that connects directly to a Vitruvius-Server (https://github.com/vitruv-tools/). It is designed to graphically display and interact with views generated from a VSUM, providing an intuitive and visually appealing way to explore your project data.
+The Vitruvius Editor is an integrated development environment engineered to interface directly with a Vitruvius-Server (see https://github.com/vitruv-tools/). It is designed to convert views generated from a VSUM into graphical representations, facilitating systematic examination and analysis of project data.
 
-### Key Features
+### Primary Capabilities
 
-- **Seamless Server Integration:**  
-  The editor maintains a real-time connection with the Vitruvius-Server, ensuring you always have access to the latest updates and views.
+- **Direct Server Communication:**  
+  Establishes and maintains a real-time connection with the Vitruvius-Server, ensuring immediate access to current data views.
 
-- **Graphical Representation of Views:**  
-  Complex VSUM views can be transformed into clear, interactive visualizations, making it easier to understand and navigate your model's structure.
+- **Graphical Visualization:**  
+  Transforms complex VSUM views into interactive visual formats that support detailed analysis of model structures.
 
-- **Interactive Interface:**  
-  Experience a dynamic and responsive interface that empowers you to load views in real time, switch view dynamically, perform direct view editing, and seamlessly synchronize your modifications with the server.
+- **Interactive Operations:**  
+  Enables dynamic view switching, direct view editing, and real-time synchronization, thus allowing precise inspection and modification of project components.
 
-### How It Works
+### Operational Methodology
 
 1. **Connection Establishment:**  
-   When you launch the Vitruvius Editor, it lets you establishe a connection with your Vitruvius-Server.
+   On initialization, the editor initiates a connection with the designated Vitruvius-Server.
 
-2. **View Retrieval:**  
-   The server sends the latest VSUM views, which the editor processes and converts into visual representations.
+2. **View Acquisition:**  
+   The server transmits the latest VSUM views, which the editor processes and converts into graphical formats.
 
-3. **Interactive Display:**  
-   The converted views are rendered as interactive windows, allowing you to inspect and manage various aspects of your project with ease.
+3. **Interactive Rendering:**  
+   The visualized views are rendered as interactive interfaces, allowing users to systematically inspect and manage various aspects of the project.
 
-### Benefits
+### Advantages
 
 - **Efficiency:**  
-  Streamlined real-time updates reduce development time and improve workflow.
+  Real-time updates contribute to streamlined development workflows.
 
-- **Reusability:**  
-  The distinct separation between the ViewMapper and ContentMapper abstractions enables the modular reuse of content mappers across various views, enhancing maintainability and reducing development overhead.
+- **Modular Reusability:**  
+  The clear separation between the ViewMapper and ContentMapper abstractions supports modular reuse across different views, which enhances maintainability.
 
-- **Clarity:**  
-  Intuitive visualizations transform complex data into easily digestible formats.
-  
+- **Enhanced Clarity:**  
+  The graphical representations simplify the interpretation of complex data structures.
+
 - **Reliability:**  
-  A robust connection to the server ensures that your information is always current.
+  Continuous connectivity with the server ensures that the displayed information remains current.
 
-- **Adjustability:**  
-  Effortlessly design and implement custom view representations for your models and views, ensuring a flexible and adaptable interface that meets your specific requirements.
-
-
-The Vitruvius Editor is not just a display tool—it's a comprehensive solution that empowers developers to work smarter and more efficiently with Vitruvius.
+- **Customizability:**  
+  The system permits the design and implementation of custom view representations to accommodate specific project requirements.
