@@ -27,7 +27,7 @@ fun applySelection(
 
 **Note**: We recommend you to check if for each window given now exists a premapped window.
 
-## ViewMappper
+## ViewMapper
 
 A ViewMapper is responsible for mapping EObjects to Java Objects and vice versa. It has an generic type, that determines what Java Class the EObjects will be mapped to. 
 For example:
