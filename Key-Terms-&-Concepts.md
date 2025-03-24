@@ -36,17 +36,17 @@ For example:
 
 ### Find out which Windows exist
 
-The method `mapViewToWindows` is given root objects from a Vitruvius View and decides which windows could be mapped from those eobjects.
+The method `collectWindowsFromView` is given root objects from a Vitruvius View and decides which windows could be mapped from those eobjects.
 This method also decides the context of a window for views using this view mapper (see [Window](#window)).
 
 ```
-fun mapViewToWindows(rootObjects: List<EObject>): Set<String>
+fun collectWindowsFromView(rootObjects: List<EObject>): Set<String>
 ```
 
 
 ### Map the windows to Java Objects
 
-The method `mapEObjectsToWindowsContent` takes a list of premapped windows, which were created by a [ContentSelector](#contentselector) and now maps each premapped window to a window containing java objects. 
+The method `mapEObjectsToWindows` takes a list of premapped windows, which were created by a [ContentSelector](#contentselector) and now maps each premapped window to a window containing java objects. 
 
 The usual process is:
 - creating a list of windows
@@ -56,18 +56,18 @@ The usual process is:
 - return the windows
 
 ```
-fun mapEObjectsToWindowsContent(preMappedWindows: List<PreMappedWindow<E>>): List<Window<E>>
+fun mapEObjectsToWindows(preMappedWindows: List<PreMappedWindow<E>>): List<Window<E>>
 ```
 
 
 ### Editing
 
-Editing is done by the method `mapWindowsToEObjectsAndApplyChangesToEObjects`. It is given a list of premapped windows, which represent the current state of the view and normal windows, which represent the state of edited windows by the frontend. The methods task is, to map the windows back, determine valid changes and applying it to premapped windows. The changes should only be applied to eobjects contained by premapped windows as those come from a Vitruvius View. Those changes will then be tracked by the Vitruivus **StateBasedChangeResolutionStrategy**.
+Editing is done by the method `applyWindowChangesToView`. It is given a list of premapped windows, which represent the current state of the view and normal windows, which represent the state of edited windows by the frontend. The methods task is, to map the windows back, determine valid changes and applying it to premapped windows. The changes should only be applied to eobjects contained by premapped windows as those come from a Vitruvius View. Those changes will then be tracked by the Vitruivus **StateBasedChangeResolutionStrategy**.
 
 Note: To be able to map back the windows correctly, always give uuid's for objects that should later be mapped back. Use the resource of an eobject to determine its resource id and give this uuid to the object.
 
 ```
- fun mapWindowsToEObjectsAndApplyChangesToEObjects(
+ fun applyWindowChangesToView(
         preMappedWindows: List<PreMappedWindow<E>>,
         windows: List<Window<E>>,
     ): List<EObject>
